@@ -55531,7 +55531,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1jc1yznEaC"
     },
     {
       "id": "20261201-2100-gladys@asoul.love",
@@ -55556,5 +55557,6 @@
     "totalSchedules": 3128,
     "newSchedules": 0,
     "updatedSchedules": 1
-  }
+  },
+  "lastReplayUpdate": "2026-11-29T17:19:21.042Z"
 }
