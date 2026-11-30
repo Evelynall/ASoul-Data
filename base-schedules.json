@@ -1,5 +1,5 @@
 {
-  "version": "20261130053112",
+  "version": "20261130145831",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55538,7 +55538,7 @@
       "id": "20261130-2000-gladys@asoul.love",
       "date": "2026/11/30",
       "time": "20:00",
-      "title": "心宜思诺的游戏厅",
+      "title": "【3D游戏厅】上线就送100抽",
       "type": "节目",
       "subTitle": "心宜思诺的游戏厅",
       "category": "小心思",
@@ -55586,6 +55586,40 @@
       "isFavorite": false
     },
     {
+      "id": "20261202-1200-bella@asoul.love",
+      "date": "2026/12/02",
+      "time": "12:00",
+      "title": "【突击】一起看小当家！",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1276435989475098629",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
+      "id": "20261202-1830-diana@asoul.love",
+      "date": "2026/12/02",
+      "time": "18:30",
+      "title": "【突击】三角洲亲子游然后？",
+      "type": "突击",
+      "subTitle": "嘉然突击",
+      "category": "嘉然",
+      "dynamicUrl": "https://www.bilibili.com/opus/1276440039613530113",
+      "liveRoomUrl": "https://live.bilibili.com/22637261",
+      "icsUrl": "https://live.bilibili.com/22637261",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261202-2100-eileen@asoul.love",
       "date": "2026/12/02",
       "time": "21:00",
@@ -55594,6 +55628,23 @@
       "subTitle": "乃琳直播",
       "category": "乃琳",
       "dynamicUrl": "https://www.bilibili.com/opus/1276349463066050568",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
+      "id": "20261202-2230-eileen@asoul.love",
+      "date": "2026/12/02",
+      "time": "22:30",
+      "title": "【突击】看生化危机爆发夜",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1276437900725059591",
       "liveRoomUrl": "https://live.bilibili.com/22625027",
       "icsUrl": "https://live.bilibili.com/22625027",
       "completed": false,
@@ -55705,10 +55756,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-11-30T05:31:12.228Z",
+  "lastUpdate": "2026-11-30T14:58:31.163Z",
   "updateInfo": {
-    "totalSchedules": 3137,
-    "newSchedules": 9,
-    "updatedSchedules": 1
+    "totalSchedules": 3140,
+    "newSchedules": 3,
+    "updatedSchedules": 10
   }
 }
