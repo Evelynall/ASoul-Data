@@ -1,5 +1,5 @@
 {
-  "version": "20261201132648",
+  "version": "20261201221832",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55726,7 +55726,7 @@
       "id": "20261204-2200-gladys@asoul.love",
       "date": "2026/12/04",
       "time": "22:00",
-      "title": "思诺直播",
+      "title": "【电台】螺，小别胜新~",
       "type": "电台",
       "subTitle": "思诺直播",
       "category": "思诺",
@@ -55757,10 +55757,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-01T13:26:48.025Z",
+  "lastUpdate": "2026-12-01T22:18:32.362Z",
   "updateInfo": {
     "totalSchedules": 3140,
     "newSchedules": 0,
-    "updatedSchedules": 12
+    "updatedSchedules": 10
   }
 }
