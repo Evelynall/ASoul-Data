@@ -1,5 +1,5 @@
 {
-  "version": "20261202103917",
+  "version": "20261202193048",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55794,13 +55794,29 @@
       "isIcs": true,
       "isAnime": false,
       "isFavorite": false
+    },
+    {
+      "id": "20261206-1600-diana@asoul.love",
+      "date": "2026/12/06",
+      "time": "16:00",
+      "title": "【突击】来点鸣潮KTV！",
+      "type": "突击",
+      "subTitle": "嘉然突击",
+      "category": "嘉然",
+      "dynamicUrl": "https://www.bilibili.com/opus/1277228419538485249",
+      "liveRoomUrl": "https://live.bilibili.com/22637261",
+      "icsUrl": "https://live.bilibili.com/22637261",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-02T10:39:17.866Z",
+  "lastUpdate": "2026-12-02T19:30:48.413Z",
   "updateInfo": {
-    "totalSchedules": 3142,
-    "newSchedules": 2,
-    "updatedSchedules": 10
-  },
-  "lastReplayUpdate": "2026-12-02T16:40:00.818Z"
+    "totalSchedules": 3143,
+    "newSchedules": 1,
+    "updatedSchedules": 8
+  }
 }
