@@ -1,5 +1,5 @@
 {
-  "version": "20261202050511",
+  "version": "20261202103917",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55708,6 +55708,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261204-1200-bella@asoul.love",
+      "date": "2026/12/04",
+      "time": "12:00",
+      "title": "【突击】树恨我？",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1277160533269676055",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261204-2000-diana@asoul.love",
       "date": "2026/12/04",
       "time": "20:00",
@@ -55742,6 +55759,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261205-1200-bella@asoul.love",
+      "date": "2026/12/05",
+      "time": "12:00",
+      "title": "【突击】梦赴光寥之乡然后前瞻",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1277160035040886784",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261205-2100-bella@asoul.love",
       "date": "2026/12/05",
       "time": "21:00",
@@ -55759,11 +55793,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-02T05:05:11.746Z",
+  "lastUpdate": "2026-12-02T10:39:17.866Z",
   "updateInfo": {
-    "totalSchedules": 3140,
-    "newSchedules": 0,
+    "totalSchedules": 3142,
+    "newSchedules": 2,
     "updatedSchedules": 10
-  },
-  "lastReplayUpdate": "2026-12-02T06:21:04.251Z"
+  }
 }
