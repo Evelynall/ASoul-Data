@@ -1,5 +1,5 @@
 {
-  "version": "20261204121941",
+  "version": "20261204162923",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55833,6 +55833,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261211-1800-491716354@asoul.love",
+      "date": "2026/12/11",
+      "time": "18:00",
+      "title": "今州杯S16决赛",
+      "type": "节目",
+      "subTitle": "491716354直播",
+      "category": "其他",
+      "dynamicUrl": "https://www.bilibili.com/opus/1277945498676756537",
+      "liveRoomUrl": "https://space.bilibili.com/491716354",
+      "icsUrl": "https://space.bilibili.com/491716354",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261211-1850-eileen@asoul.love",
       "date": "2026/12/11",
       "time": "18:50",
@@ -55867,10 +55884,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-04T12:19:41.039Z",
+  "lastUpdate": "2026-12-04T16:29:23.122Z",
   "updateInfo": {
-    "totalSchedules": 3146,
-    "newSchedules": 2,
-    "updatedSchedules": 7
+    "totalSchedules": 3147,
+    "newSchedules": 1,
+    "updatedSchedules": 6
   }
 }
