@@ -1,5 +1,5 @@
 {
-  "version": "20261203230459",
+  "version": "20261204050020",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55814,12 +55814,29 @@
       "isIcs": true,
       "isAnime": false,
       "isFavorite": false
+    },
+    {
+      "id": "20261206-1900-eileen@asoul.love",
+      "date": "2026/12/06",
+      "time": "19:00",
+      "title": "【突击】打一打街霸6排位！",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1277813192196620293",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-03T23:04:59.524Z",
+  "lastUpdate": "2026-12-04T05:00:20.481Z",
   "updateInfo": {
-    "totalSchedules": 3143,
-    "newSchedules": 0,
+    "totalSchedules": 3144,
+    "newSchedules": 1,
     "updatedSchedules": 6
   }
 }
