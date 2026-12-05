@@ -1,5 +1,5 @@
 {
-  "version": "20261205053019",
+  "version": "20261205130041",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55841,7 +55841,7 @@
       "time": "18:00",
       "title": "今州杯S16决赛",
       "type": "节目",
-      "subTitle": "491716354直播",
+      "subTitle": "今州杯S16决赛",
       "category": "其他",
       "dynamicUrl": "https://www.bilibili.com/opus/1277945498676756537",
       "liveRoomUrl": "https://space.bilibili.com/491716354",
@@ -55887,7 +55887,7 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-05T05:30:19.515Z",
+  "lastUpdate": "2026-12-05T13:00:41.413Z",
   "updateInfo": {
     "totalSchedules": 3147,
     "newSchedules": 0,
