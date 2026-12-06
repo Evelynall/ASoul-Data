@@ -55818,7 +55818,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1bvCMzYETh"
     },
     {
       "id": "20261206-1900-eileen@asoul.love",
@@ -55928,5 +55929,6 @@
     "totalSchedules": 3149,
     "newSchedules": 2,
     "updatedSchedules": 5
-  }
+  },
+  "lastReplayUpdate": "2026-12-06T13:02:56.380Z"
 }
