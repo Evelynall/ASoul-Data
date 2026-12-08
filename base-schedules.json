@@ -1,5 +1,5 @@
 {
-  "version": "20261208091526",
+  "version": "20261208151419",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55860,7 +55860,7 @@
       "id": "20261208-1930-fiona@asoul.love",
       "date": "2026/12/08",
       "time": "19:30",
-      "title": "心宜直播",
+      "title": "【3D】行李箱装不下了......",
       "type": "日常",
       "subTitle": "心宜直播",
       "category": "心宜",
@@ -55894,7 +55894,7 @@
       "id": "20261208-2100-gladys@asoul.love",
       "date": "2026/12/08",
       "time": "21:00",
-      "title": "思诺直播",
+      "title": "【3D】100问 冬季特别篇",
       "type": "日常",
       "subTitle": "思诺直播",
       "category": "思诺",
@@ -56146,6 +56146,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261212-1200-diana@asoul.love",
+      "date": "2026/12/12",
+      "time": "12:00",
+      "title": "【突击】RERE首播然后洲！",
+      "type": "突击",
+      "subTitle": "嘉然突击",
+      "category": "嘉然",
+      "dynamicUrl": "https://www.bilibili.com/opus/1279407174784647172",
+      "liveRoomUrl": "https://live.bilibili.com/22637261",
+      "icsUrl": "https://live.bilibili.com/22637261",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261212-2000-fiona@asoul.love",
       "date": "2026/12/12",
       "time": "20:00",
@@ -56163,10 +56180,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-08T09:15:26.726Z",
+  "lastUpdate": "2026-12-08T15:14:19.141Z",
   "updateInfo": {
-    "totalSchedules": 3163,
-    "newSchedules": 2,
-    "updatedSchedules": 17
+    "totalSchedules": 3164,
+    "newSchedules": 1,
+    "updatedSchedules": 19
   }
 }
