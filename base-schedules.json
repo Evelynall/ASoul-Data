@@ -1,5 +1,5 @@
 {
-  "version": "20261208014658",
+  "version": "20261208091526",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -55854,8 +55854,7 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV13vkfzkEF1"
+      "isFavorite": false
     },
     {
       "id": "20261208-1930-fiona@asoul.love",
@@ -55960,6 +55959,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261210-1200-bella@asoul.love",
+      "date": "2026/12/10",
+      "time": "12:00",
+      "title": "【突击】继续看小当家！",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1279363765611003913",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261210-1400-gladys@asoul.love",
       "date": "2026/12/10",
       "time": "14:00",
@@ -56004,6 +56020,23 @@
       "dynamicUrl": "https://www.bilibili.com/opus/1278945055630950451",
       "liveRoomUrl": "https://live.bilibili.com/22637261",
       "icsUrl": "https://live.bilibili.com/22637261",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
+      "id": "20261211-0830-eileen@asoul.love",
+      "date": "2026/12/11",
+      "time": "08:30",
+      "title": "【突击】早起看TGA颁奖！",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1279312264653963321",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
       "completed": false,
       "note": "",
       "isIcs": true,
@@ -56130,11 +56163,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-08T01:46:58.006Z",
+  "lastUpdate": "2026-12-08T09:15:26.726Z",
   "updateInfo": {
-    "totalSchedules": 3161,
-    "newSchedules": 0,
+    "totalSchedules": 3163,
+    "newSchedules": 2,
     "updatedSchedules": 17
-  },
-  "lastReplayUpdate": "2026-12-08T07:02:25.054Z"
+  }
 }
