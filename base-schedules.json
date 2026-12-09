@@ -55926,7 +55926,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1yZCqzgEe7"
     },
     {
       "id": "20261209-1800-eileen@asoul.love",
@@ -55943,7 +55944,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1pkCBzgE7i"
     },
     {
       "id": "20261209-2100-eileen@asoul.love",
@@ -55960,7 +55962,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1VqCqzRE13"
     },
     {
       "id": "20261210-1200-bella@asoul.love",
@@ -56189,5 +56192,6 @@
     "totalSchedules": 3164,
     "newSchedules": 0,
     "updatedSchedules": 13
-  }
+  },
+  "lastReplayUpdate": "2026-12-09T17:44:16.019Z"
 }
