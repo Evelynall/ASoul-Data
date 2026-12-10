@@ -55980,7 +55980,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1E9C7zGEVL"
     },
     {
       "id": "20261210-1400-gladys@asoul.love",
@@ -55997,7 +55998,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1qiCEzkEUm"
     },
     {
       "id": "20261210-1930-bella@asoul.love",
@@ -56014,7 +56016,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1izCEz6EcE"
     },
     {
       "id": "20261210-2100-diana@asoul.love",
@@ -56031,7 +56034,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1ggCEzhEH6"
     },
     {
       "id": "20261210-2230-fiona@asoul.love",
@@ -56048,7 +56052,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1z7CHzpESP"
     },
     {
       "id": "20261211-0830-eileen@asoul.love",
@@ -56243,5 +56248,6 @@
     "totalSchedules": 3167,
     "newSchedules": 1,
     "updatedSchedules": 10
-  }
+  },
+  "lastReplayUpdate": "2026-12-10T19:23:00.455Z"
 }
