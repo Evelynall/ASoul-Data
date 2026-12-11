@@ -56106,7 +56106,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1TXCtzXEoL"
     },
     {
       "id": "20261211-1800-491716354@asoul.love",
@@ -56268,5 +56269,5 @@
     "newSchedules": 1,
     "updatedSchedules": 11
   },
-  "lastReplayUpdate": "2026-12-11T08:17:44.163Z"
+  "lastReplayUpdate": "2026-12-11T10:50:03.753Z"
 }
