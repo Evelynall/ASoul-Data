@@ -1,5 +1,5 @@
 {
-  "version": "20261211004654",
+  "version": "20261211054334",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56076,7 +56076,7 @@
       "id": "20261211-1200-fiona@asoul.love",
       "date": "2026/12/11",
       "time": "12:00",
-      "title": "心宜直播",
+      "title": "【2D】生日会tag后日谈~",
       "type": "日常",
       "subTitle": "心宜直播",
       "category": "心宜",
@@ -56241,13 +56241,29 @@
       "isIcs": true,
       "isAnime": false,
       "isFavorite": false
+    },
+    {
+      "id": "20261226-2000-eileen@asoul.love",
+      "date": "2026/12/26",
+      "time": "20:00",
+      "title": "【六周年纪念直播】好戏开场",
+      "type": "节目",
+      "subTitle": "六周年纪念直播",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1280441265481056259",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-11T00:46:54.176Z",
+  "lastUpdate": "2026-12-11T05:43:34.989Z",
   "updateInfo": {
-    "totalSchedules": 3167,
-    "newSchedules": 0,
+    "totalSchedules": 3168,
+    "newSchedules": 1,
     "updatedSchedules": 11
-  },
-  "lastReplayUpdate": "2026-12-11T02:10:47.707Z"
+  }
 }
