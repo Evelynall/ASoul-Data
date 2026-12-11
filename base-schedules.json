@@ -1,5 +1,5 @@
 {
-  "version": "20261211054334",
+  "version": "20261211130313",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56070,8 +56070,7 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV1NRCxzCELE"
+      "isFavorite": false
     },
     {
       "id": "20261211-1200-fiona@asoul.love",
@@ -56088,14 +56087,13 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV13kCxzQEN6"
+      "isFavorite": false
     },
     {
       "id": "20261211-1500-gladys@asoul.love",
       "date": "2026/12/11",
       "time": "15:00",
-      "title": "思诺直播",
+      "title": "【2D】歌词那点事儿~",
       "type": "日常",
       "subTitle": "思诺直播",
       "category": "思诺",
@@ -56106,8 +56104,7 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV1TXCtzXEoL"
+      "isFavorite": false
     },
     {
       "id": "20261211-1800-491716354@asoul.love",
@@ -56246,6 +56243,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261219-1600-gladys@asoul.love",
+      "date": "2026/12/19",
+      "time": "16:00",
+      "title": "【2D鸣潮】3.1主线！！",
+      "type": "突击",
+      "subTitle": "思诺突击",
+      "category": "思诺",
+      "dynamicUrl": "https://www.bilibili.com/opus/1280545508630200341",
+      "liveRoomUrl": "https://live.bilibili.com/30858592",
+      "icsUrl": "https://live.bilibili.com/30858592",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261226-2000-eileen@asoul.love",
       "date": "2026/12/26",
       "time": "20:00",
@@ -56253,7 +56267,7 @@
       "type": "节目",
       "subTitle": "六周年纪念直播",
       "category": "乃琳",
-      "dynamicUrl": "https://www.bilibili.com/opus/1280441265481056259",
+      "dynamicUrl": "https://www.bilibili.com/opus/1280472352484753410",
       "liveRoomUrl": "https://live.bilibili.com/22625027",
       "icsUrl": "https://live.bilibili.com/22625027",
       "completed": false,
@@ -56263,11 +56277,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-11T05:43:34.989Z",
+  "lastUpdate": "2026-12-11T13:03:13.621Z",
   "updateInfo": {
-    "totalSchedules": 3168,
+    "totalSchedules": 3169,
     "newSchedules": 1,
-    "updatedSchedules": 11
-  },
-  "lastReplayUpdate": "2026-12-11T10:50:03.753Z"
+    "updatedSchedules": 12
+  }
 }
