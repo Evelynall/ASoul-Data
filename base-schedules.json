@@ -56195,7 +56195,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1RJyczWEup"
     },
     {
       "id": "20261212-1730-bella@asoul.love",
@@ -56374,5 +56375,5 @@
     "newSchedules": 5,
     "updatedSchedules": 6
   },
-  "lastReplayUpdate": "2026-12-12T06:25:33.575Z"
+  "lastReplayUpdate": "2026-12-12T08:31:59.291Z"
 }
