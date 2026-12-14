@@ -1,5 +1,5 @@
 {
-  "version": "20261213231602",
+  "version": "20261214033937",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56340,6 +56340,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261215-1200-bella@asoul.love",
+      "date": "2026/12/15",
+      "time": "12:00",
+      "title": "【突击】最后的小当家",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1281525276610658306",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261216-1830-gladys@asoul.love",
       "date": "2026/12/16",
       "time": "18:30",
@@ -56391,11 +56408,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-13T23:16:02.627Z",
+  "lastUpdate": "2026-12-14T03:39:37.247Z",
   "updateInfo": {
-    "totalSchedules": 3175,
-    "newSchedules": 0,
+    "totalSchedules": 3176,
+    "newSchedules": 1,
     "updatedSchedules": 6
-  },
-  "lastReplayUpdate": "2026-12-14T00:19:43.322Z"
+  }
 }
