@@ -1,5 +1,5 @@
 {
-  "version": "20261215040829",
+  "version": "20261215095742",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56411,6 +56411,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261216-0900-bella@asoul.love",
+      "date": "2026/12/16",
+      "time": "09:00",
+      "title": "【突击】早安电台",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1281961928749482000",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261216-1800-gladys@asoul.love",
       "date": "2026/12/16",
       "time": "18:00",
@@ -56632,11 +56649,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-15T04:08:29.436Z",
+  "lastUpdate": "2026-12-15T09:57:42.013Z",
   "updateInfo": {
-    "totalSchedules": 3189,
-    "newSchedules": 0,
+    "totalSchedules": 3190,
+    "newSchedules": 1,
     "updatedSchedules": 16
-  },
-  "lastReplayUpdate": "2026-12-15T05:55:09.176Z"
+  }
 }
