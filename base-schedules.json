@@ -1,5 +1,5 @@
 {
-  "version": "20261216055024",
+  "version": "20261216104348",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56429,8 +56429,7 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV1wDm2zrEVk"
+      "isFavorite": false
     },
     {
       "id": "20261216-1200-eileen@asoul.love",
@@ -56447,14 +56446,13 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV1xAm2zCEcY"
+      "isFavorite": false
     },
     {
       "id": "20261216-1800-gladys@asoul.love",
       "date": "2026/12/16",
       "time": "18:00",
-      "title": "思诺直播",
+      "title": "【2D】聊聊天7点小诺影厅~",
       "type": "2D",
       "subTitle": "思诺直播",
       "category": "思诺",
@@ -56570,6 +56568,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261218-1200-bella@asoul.love",
+      "date": "2026/12/18",
+      "time": "12:00",
+      "title": "【突击】酒鬼女神的酒诡",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1282313669360746502",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261218-1700-fiona@asoul.love",
       "date": "2026/12/18",
       "time": "17:00",
@@ -56597,6 +56612,23 @@
       "dynamicUrl": "https://www.bilibili.com/opus/1281542651897708548",
       "liveRoomUrl": "https://live.bilibili.com/22632424",
       "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
+      "id": "20261218-2230-eileen@asoul.love",
+      "date": "2026/12/18",
+      "time": "22:30",
+      "title": "【突击】白银之城！",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1282313136775364641",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
       "completed": false,
       "note": "",
       "isIcs": true,
@@ -56638,6 +56670,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261219-2300-eileen@asoul.love",
+      "date": "2026/12/19",
+      "time": "23:00",
+      "title": "【突击】晚安电台！",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1282313046638723080",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261220-2000-gladys@asoul.love",
       "date": "2026/12/20",
       "time": "20:00",
@@ -56672,11 +56721,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-16T05:50:24.380Z",
+  "lastUpdate": "2026-12-16T10:43:48.560Z",
   "updateInfo": {
-    "totalSchedules": 3191,
-    "newSchedules": 0,
+    "totalSchedules": 3194,
+    "newSchedules": 3,
     "updatedSchedules": 14
-  },
-  "lastReplayUpdate": "2026-12-16T09:28:24.869Z"
+  }
 }
