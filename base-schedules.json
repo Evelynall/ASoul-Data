@@ -1,5 +1,5 @@
 {
-  "version": "20261216182837",
+  "version": "20261216205808",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56727,11 +56727,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-16T18:28:37.353Z",
+  "lastUpdate": "2026-12-16T20:58:08.083Z",
   "updateInfo": {
     "totalSchedules": 3194,
     "newSchedules": 0,
     "updatedSchedules": 12
-  },
-  "lastReplayUpdate": "2026-12-16T19:13:08.474Z"
+  }
 }
