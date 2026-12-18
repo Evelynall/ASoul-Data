@@ -1,5 +1,5 @@
 {
-  "version": "20261218032930",
+  "version": "20261218102236",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56614,7 +56614,7 @@
       "id": "20261218-1700-fiona@asoul.love",
       "date": "2026/12/18",
       "time": "17:00",
-      "title": "心宜直播",
+      "title": "【2D】小宜放映室~",
       "type": "2D",
       "subTitle": "心宜直播",
       "category": "心宜",
@@ -56736,8 +56736,8 @@
       "title": "【六周年纪念直播】好戏开场",
       "type": "节目",
       "subTitle": "六周年纪念直播",
-      "category": "乃琳",
-      "dynamicUrl": "https://www.bilibili.com/opus/1280472352484753410",
+      "category": "嘉然+乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1283098454413803521",
       "liveRoomUrl": "https://live.bilibili.com/22625027",
       "icsUrl": "https://live.bilibili.com/22625027",
       "completed": false,
@@ -56747,7 +56747,7 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-18T03:29:30.713Z",
+  "lastUpdate": "2026-12-18T10:22:36.997Z",
   "updateInfo": {
     "totalSchedules": 3195,
     "newSchedules": 0,
