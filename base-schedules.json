@@ -1,5 +1,5 @@
 {
-  "version": "20261218173718",
+  "version": "20261219032416",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56740,7 +56740,7 @@
       "title": "【六周年纪念直播】好戏开场",
       "type": "节目",
       "subTitle": "六周年纪念直播",
-      "category": "嘉然+乃琳",
+      "category": "A-SOUL",
       "dynamicUrl": "https://www.bilibili.com/opus/1283098454413803521",
       "liveRoomUrl": "https://live.bilibili.com/22625027",
       "icsUrl": "https://live.bilibili.com/22625027",
@@ -56751,11 +56751,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-18T17:37:18.945Z",
+  "lastUpdate": "2026-12-19T03:24:16.450Z",
   "updateInfo": {
     "totalSchedules": 3195,
     "newSchedules": 0,
     "updatedSchedules": 5
-  },
-  "lastReplayUpdate": "2026-12-19T00:14:14.056Z"
+  }
 }
