@@ -56734,7 +56734,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1GrUszwEGX"
     },
     {
       "id": "20261222-1900-diana@asoul.love",
@@ -56793,5 +56794,6 @@
     "totalSchedules": 3197,
     "newSchedules": 0,
     "updatedSchedules": 4
-  }
+  },
+  "lastReplayUpdate": "2026-12-20T14:58:31.118Z"
 }
