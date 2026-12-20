@@ -1,5 +1,5 @@
 {
-  "version": "20261220030333",
+  "version": "20261220095736",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56737,6 +56737,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261222-1900-diana@asoul.love",
+      "date": "2026/12/22",
+      "time": "19:00",
+      "title": "【突击】三角洲亲子游！",
+      "type": "突击",
+      "subTitle": "嘉然突击",
+      "category": "嘉然",
+      "dynamicUrl": "https://www.bilibili.com/opus/1283793186821505027",
+      "liveRoomUrl": "https://live.bilibili.com/22637261",
+      "icsUrl": "https://live.bilibili.com/22637261",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261226-2000-eileen@asoul.love",
       "date": "2026/12/26",
       "time": "20:00",
@@ -56752,12 +56769,29 @@
       "isIcs": true,
       "isAnime": false,
       "isFavorite": false
+    },
+    {
+      "id": "20261227-1600-eileen@asoul.love",
+      "date": "2026/12/27",
+      "time": "16:00",
+      "title": "【突击】鸣潮4.0！",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1283824501466857480",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-20T03:03:33.343Z",
+  "lastUpdate": "2026-12-20T09:57:36.848Z",
   "updateInfo": {
-    "totalSchedules": 3195,
-    "newSchedules": 0,
+    "totalSchedules": 3197,
+    "newSchedules": 2,
     "updatedSchedules": 2
   }
 }
