@@ -1,5 +1,5 @@
 {
-  "version": "20261223041709",
+  "version": "20261223111417",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -56830,7 +56830,7 @@
       "id": "20261223-1700-gladys@asoul.love",
       "date": "2026/12/23",
       "time": "17:00",
-      "title": "思诺直播",
+      "title": "【2D】护嗓最后一天！",
       "type": "2D",
       "subTitle": "思诺直播",
       "category": "思诺",
@@ -56963,6 +56963,40 @@
       "isFavorite": false
     },
     {
+      "id": "20261224-2230-diana@asoul.love",
+      "date": "2026/12/24",
+      "time": "22:30",
+      "title": "【突击】然糖的百日纪念！",
+      "type": "突击",
+      "subTitle": "嘉然突击",
+      "category": "嘉然",
+      "dynamicUrl": "https://www.bilibili.com/opus/1284921285740068881",
+      "liveRoomUrl": "https://live.bilibili.com/22637261",
+      "icsUrl": "https://live.bilibili.com/22637261",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
+      "id": "20261225-0930-bella@asoul.love",
+      "date": "2026/12/25",
+      "time": "09:30",
+      "title": "【突击】战双·眠于厄寐之境",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1284921839831744513",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261225-1800-gladys@asoul.love",
       "date": "2026/12/25",
       "time": "18:00",
@@ -57048,10 +57082,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-23T04:17:09.531Z",
+  "lastUpdate": "2026-12-23T11:14:17.992Z",
   "updateInfo": {
-    "totalSchedules": 3212,
-    "newSchedules": 0,
+    "totalSchedules": 3214,
+    "newSchedules": 2,
     "updatedSchedules": 14
   }
 }
