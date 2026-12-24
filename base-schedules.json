@@ -56914,7 +56914,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1bXSWzZEzs"
     },
     {
       "id": "20261224-1700-fiona@asoul.love",
@@ -57092,5 +57093,6 @@
     "totalSchedules": 3214,
     "newSchedules": 0,
     "updatedSchedules": 11
-  }
+  },
+  "lastReplayUpdate": "2026-12-24T11:15:10.718Z"
 }
