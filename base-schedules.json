@@ -1,5 +1,5 @@
 {
-  "version": "20261225151705",
+  "version": "20261225183748",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -57061,6 +57061,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261226-1500-gladys@asoul.love",
+      "date": "2026/12/26",
+      "time": "15:00",
+      "title": "【2D】星愿节正来临～",
+      "type": "突击",
+      "subTitle": "思诺突击",
+      "category": "思诺",
+      "dynamicUrl": "https://www.bilibili.com/opus/1285792485496324129",
+      "liveRoomUrl": "https://live.bilibili.com/30858592",
+      "icsUrl": "https://live.bilibili.com/30858592",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20261226-2000-eileen@asoul.love",
       "date": "2026/12/26",
       "time": "20:00",
@@ -57146,11 +57163,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-25T15:17:05.226Z",
+  "lastUpdate": "2026-12-25T18:37:48.121Z",
   "updateInfo": {
-    "totalSchedules": 3217,
+    "totalSchedules": 3218,
     "newSchedules": 1,
-    "updatedSchedules": 8
-  },
-  "lastReplayUpdate": "2026-12-25T16:07:15.016Z"
+    "updatedSchedules": 6
+  }
 }
