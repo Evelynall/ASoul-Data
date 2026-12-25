@@ -1,5 +1,5 @@
 {
-  "version": "20261225040258",
+  "version": "20261225112223",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -57044,11 +57044,11 @@
       "id": "20261226-2000-eileen@asoul.love",
       "date": "2026/12/26",
       "time": "20:00",
-      "title": "好戏开场",
+      "title": "【六周年纪念直播】好戏开场",
       "type": "节目",
-      "subTitle": "六周年纪念直播",
+      "subTitle": "A-SOUL六周年纪念直播",
       "category": "A-SOUL",
-      "dynamicUrl": "https://www.bilibili.com/opus/1284140666861912072",
+      "dynamicUrl": "https://www.bilibili.com/opus/1285723985124786176",
       "liveRoomUrl": "https://live.bilibili.com/22625027",
       "icsUrl": "https://live.bilibili.com/22625027",
       "completed": false,
@@ -57092,6 +57092,23 @@
       "isFavorite": false
     },
     {
+      "id": "20261228-1830-eileen@asoul.love",
+      "date": "2026/12/28",
+      "time": "18:30",
+      "title": "【突击】激战无息！",
+      "type": "突击",
+      "subTitle": "乃琳突击",
+      "category": "乃琳",
+      "dynamicUrl": "https://www.bilibili.com/opus/1285704992717537283",
+      "liveRoomUrl": "https://live.bilibili.com/22625027",
+      "icsUrl": "https://live.bilibili.com/22625027",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
       "id": "20270103-1600-diana@asoul.love",
       "date": "2027/01/03",
       "time": "16:00",
@@ -57109,10 +57126,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-25T04:02:58.664Z",
+  "lastUpdate": "2026-12-25T11:22:23.184Z",
   "updateInfo": {
-    "totalSchedules": 3215,
-    "newSchedules": 0,
+    "totalSchedules": 3216,
+    "newSchedules": 1,
     "updatedSchedules": 7
   }
 }
