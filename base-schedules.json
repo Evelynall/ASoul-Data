@@ -1,5 +1,5 @@
 {
-  "version": "20261226105046",
+  "version": "20261226143007",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -57075,8 +57075,7 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV13ESEz2EEo"
+      "isFavorite": false
     },
     {
       "id": "20261226-2000-eileen@asoul.love",
@@ -57164,11 +57163,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-26T10:50:46.499Z",
+  "lastUpdate": "2026-12-26T14:30:07.292Z",
   "updateInfo": {
     "totalSchedules": 3218,
     "newSchedules": 0,
     "updatedSchedules": 7
-  },
-  "lastReplayUpdate": "2026-12-26T10:52:26.031Z"
+  }
 }
