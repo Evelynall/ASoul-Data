@@ -1,5 +1,5 @@
 {
-  "version": "20261227105845",
+  "version": "20261227145434",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -57111,8 +57111,7 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false,
-      "officialRecordUrl": "https://www.bilibili.com/video/BV1FV27znEis"
+      "isFavorite": false
     },
     {
       "id": "20261227-1500-eileen@asoul.love",
@@ -57152,7 +57151,7 @@
       "id": "20261227-2000-fiona@asoul.love",
       "date": "2026/12/27",
       "time": "20:00",
-      "title": "心宜思诺的游戏厅",
+      "title": "【3D游戏厅】链在一起！",
       "type": "节目",
       "subTitle": "心宜思诺的游戏厅",
       "category": "小心思",
@@ -57234,11 +57233,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-27T10:58:45.719Z",
+  "lastUpdate": "2026-12-27T14:54:34.325Z",
   "updateInfo": {
     "totalSchedules": 3222,
-    "newSchedules": 2,
-    "updatedSchedules": 5
-  },
-  "lastReplayUpdate": "2026-12-27T11:00:04.700Z"
+    "newSchedules": 0,
+    "updatedSchedules": 7
+  }
 }
