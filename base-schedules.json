@@ -1,5 +1,5 @@
 {
-  "version": "20261231115824",
+  "version": "20261231155006",
   "schedules": [
     {
       "id": "20210128-2000-bella@asoul.love",
@@ -57403,13 +57403,30 @@
       "id": "20261231-2200-gladys@asoul.love",
       "date": "2026/12/31",
       "time": "22:00",
-      "title": "有点宜思的世界",
+      "title": "【3D跨年回】请回答2026",
       "type": "节目",
       "subTitle": "有点宜思的世界",
       "category": "小心思",
       "dynamicUrl": "https://www.bilibili.com/opus/1286737844346290180",
       "liveRoomUrl": "https://live.bilibili.com/30858592",
       "icsUrl": "https://live.bilibili.com/30858592",
+      "completed": false,
+      "note": "",
+      "isIcs": true,
+      "isAnime": false,
+      "isFavorite": false
+    },
+    {
+      "id": "20270101-1600-bella@asoul.love",
+      "date": "2027/01/01",
+      "time": "16:00",
+      "title": "【突击】植物大战僵尸战双版",
+      "type": "突击",
+      "subTitle": "贝拉突击",
+      "category": "贝拉",
+      "dynamicUrl": "https://www.bilibili.com/opus/1287988996201250856",
+      "liveRoomUrl": "https://live.bilibili.com/22632424",
+      "icsUrl": "https://live.bilibili.com/22632424",
       "completed": false,
       "note": "",
       "isIcs": true,
@@ -57485,11 +57502,10 @@
       "isFavorite": false
     }
   ],
-  "lastUpdate": "2026-12-31T11:58:24.035Z",
+  "lastUpdate": "2026-12-31T15:50:06.562Z",
   "updateInfo": {
-    "totalSchedules": 3236,
-    "newSchedules": 3,
-    "updatedSchedules": 4
-  },
-  "lastReplayUpdate": "2026-12-31T12:00:06.409Z"
+    "totalSchedules": 3237,
+    "newSchedules": 1,
+    "updatedSchedules": 7
+  }
 }
