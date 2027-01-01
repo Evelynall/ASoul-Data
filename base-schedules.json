@@ -57450,7 +57450,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1bX2qzsEoi"
     },
     {
       "id": "20270101-1840-bella@asoul.love",
@@ -57467,7 +57468,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1Xf2ezXEMF"
     },
     {
       "id": "20270101-1840-eileen@asoul.love",
@@ -57484,7 +57486,8 @@
       "note": "",
       "isIcs": true,
       "isAnime": false,
-      "isFavorite": false
+      "isFavorite": false,
+      "officialRecordUrl": "https://www.bilibili.com/video/BV1h22qzbEUm"
     },
     {
       "id": "20270103-1600-diana@asoul.love",
@@ -57509,5 +57512,6 @@
     "totalSchedules": 3237,
     "newSchedules": 0,
     "updatedSchedules": 1
-  }
+  },
+  "lastReplayUpdate": "2027-01-01T16:59:53.993Z"
 }
